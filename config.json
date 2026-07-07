@@ -1,0 +1,23 @@
+{
+  "output_dir": "reports",
+  "report_prefix": "Excel_Report",
+  "schedule": {
+    "frequency": "daily",
+    "time": "08:00",
+    "day": "monday",
+    "month_day": 1
+  },
+  "email": {
+    "enabled": false,
+    "smtp_host": "smtp.gmail.com",
+    "smtp_port": 587,
+    "username": "your_email@gmail.com",
+    "password": "your_app_password",
+    "recipients": ["manager@company.com"]
+  },
+  "data": {
+    "source": "generated",
+    "n_records": 120,
+    "seed": 42
+  }
+}

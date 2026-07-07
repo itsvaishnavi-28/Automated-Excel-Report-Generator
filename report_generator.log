@@ -1,0 +1,4 @@
+2026-06-29 09:53:13,446  INFO      src.config — Config loaded from config.json
+2026-06-29 09:53:13,448  INFO      main — Generating report data (120 records)...
+2026-06-29 09:53:13,649  INFO      src.report_generator — Report saved: reports/Excel_Report_20260629_095313.xlsx
+2026-06-29 09:53:13,649  INFO      main — ✅  Report ready: reports/Excel_Report_20260629_095313.xlsx
